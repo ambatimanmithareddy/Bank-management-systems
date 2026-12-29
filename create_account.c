@@ -20,22 +20,22 @@ void create_account(BANK **hptr)
 		temp->acc_no = acc++;
                 
 		printf("\n enter customer name: ");
-		scanf(" %29[^\n]",temp->name);
+		scanf(" %s",temp->name);
 
 		printf("\n enter address: ");
-		scanf(" %49[^\n]",temp->address);
+		scanf(" %s",temp->address);
 
 		printf("\n enter phone number: ");
-		scanf(" %14s",temp->phone);
+		scanf(" %d",&temp->phone);
 
 		printf("\n enter pin: ");
 		scanf(" %d",&temp->pin);
 
 		printf("\n account type: ");
-		scanf("%14s",temp->type);
+		scanf("%s",temp->type);
 
 		printf("enter initial balance:");
-		scanf("%f"&temp->balance);
+		scanf("%f",&temp->balance);
 
 		if(temp->balance < 2000)
 		{
@@ -45,7 +45,7 @@ void create_account(BANK **hptr)
 		}
 		temp->next = *hptr;
 		*hptr = temp;
-		printf("\n account created successfully");
+		printf(" account created successfully\n");
 		printf("\n Do you want add another account (y/n)?");
 		scanf("%c",&ch);
 
